@@ -1,16 +1,28 @@
 # API429 Lancelot Video Pipeline (`lancelot-video`)
 
+## Try it offline
+
+Exercise polling and a simulated failure before submitting a video job.
+
+```sh
+python3 -B lancelot_video_pipeline.py --self-check
+```
+
+![Excerpt from the offline run](offline-preview.png)
+
+[Open the guide](https://api429.com/video-api?utm_source=github&utm_medium=readme&utm_campaign=api429-lancelot-video-pipeline&utm_content=quickstart)
+
 **Генерация видео 720p со звуком за $0.01 через Video API — API429** / **Lancelot Video 720p + Audio Pipeline (`POST /v1/videos/generations`) — API429**
 
 Zero-dependency Python 3.10+ CLI and importable module for generating **10-second 720p video clips with native audio** using **`lancelot-video`** on **API429** (`https://gateway.api429.com`) — built for vertical Reels/Shorts (`9:16`) and widescreen YouTube/ad creatives (`16:9`).
 
 ## Canonical Links & Documentation
 
-- **Video Generation API Guide:** [https://api429.com/video-api](https://api429.com/video-api)
-- **AI Video Creatives Marketing Pipeline:** [https://api429.com/blog/ai-video-creatives-api-marketing-pipeline](https://api429.com/blog/ai-video-creatives-api-marketing-pipeline)
-- **Model Catalog:** [https://api429.com/models](https://api429.com/models)
-- **Pricing:** [https://api429.com/pricing](https://api429.com/pricing)
-- **Client Documentation:** [https://api429.com/docs](https://api429.com/docs)
+- **Video Generation API Guide:** [https://api429.com/video-api](https://api429.com/video-api?utm_source=github&utm_medium=readme&utm_campaign=api429-lancelot-video-pipeline&utm_content=guide)
+- **AI Video Creatives Marketing Pipeline:** [https://api429.com/blog/ai-video-creatives-api-marketing-pipeline](https://api429.com/blog/ai-video-creatives-api-marketing-pipeline?utm_source=github&utm_medium=readme&utm_campaign=api429-lancelot-video-pipeline&utm_content=guide)
+- **Model Catalog:** [https://api429.com/models](https://api429.com/models?utm_source=github&utm_medium=readme&utm_campaign=api429-lancelot-video-pipeline&utm_content=guide)
+- **Pricing:** [https://api429.com/pricing](https://api429.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=api429-lancelot-video-pipeline&utm_content=guide)
+- **Client Documentation:** [https://api429.com/docs](https://api429.com/docs?utm_source=github&utm_medium=readme&utm_campaign=api429-lancelot-video-pipeline&utm_content=guide)
 
 ---
 
